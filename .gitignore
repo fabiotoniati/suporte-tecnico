@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# build/test artifacts
+code.html
+screen.png
+test_client.*
+test_query.mjs
+test_client_select.mjs
+.agents/
